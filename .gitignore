@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data: newsletters, debug dumps, tracking state, spreadsheets
+pdf_inbox/
+debug_output/
+processed_pdfs.json
+.processed_pdfs.json
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# OS / editors
+.DS_Store
+._*
+.idea/
+.vscode/
+.claude/
